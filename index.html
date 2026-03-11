@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+	<head>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+		<title>week 2</title>
+		<style type="text/css">
+			#maindiv{
+				width: 100%;
+				height: auto;
+				padding: 30px 1% 0px 1%;
+			}
+			h2, h4{
+				color: white;
+			}
+			#exdiv{
+				display: flex;
+				background-color: white;
+				margin: 1% 5% 1% 5%;
+				border-radius: 5px;
+				border-color: black;
+				height: auto;
+				flex-direction: column;
+				border-left: 1px solid black;
+				border-right: 1px solid black;
+				border-bottom: 1px solid black;
+			}
+			#hdiv{
+				width: 100%;
+				height: auto;
+				margin: 1%;
+			}
+			#ex{
+				height: 50px;
+				background-color: rgb(0, 0, 0);
+				border-radius: 5px 5px 0px 0px;
+				color: white;
+				font-size: 30px;
+				text-align: center;
+			}
+			#tags{
+				color: rgb(70, 70, 247);
+				font-size: 25px;
+			}
+			#exbutton{
+				width: 300px;
+				height: 90px;
+				border-radius: 5px;
+				background-color: rgb(37, 37, 37);
+				color: white;
+				margin-top: 10px;
+				margin-bottom: 10px;
+				font-size: 50px;
+			}
+			input{
+				margin-top: 1%;
+				margin-bottom: 1%;
+				width: 300px;
+				height: 50px;
+			}
+			#headdiv{
+				width: 100%;
+				background-color: black;
+				text-align: center;
+				height: auto;
+				padding: 1%;
+			}
+		</style>
+		<div id="headdiv">
+			<h1 style="color: white; ">HTML BASIC</h1>
+		</div>
+	</head>
+	<body  style="background-color: rgb(117, 116, 116);">
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		<div id="maindiv">
+			<h2>STEP 1. HEADINGS </h2>
+			<h4>HTML에서 <a id="tags">h1</a> ~ <a id="tags">h6</a> 은 제목을 표시하는 태그로 숫자가 작을수록 큰 제목을 만들 수 있다.</h4>
+			<div id="exdiv">
+				<div id="ex">Example</div>
+				<div id="hdiv"><h1 style="color: black;">h1</h1></div>
+				<div id="hdiv"><h2 style="color: black;">h2</h2></div>
+				<div id="hdiv"><h3 style="color: black;">h3</h3></div>
+				<div id="hdiv"><h4 style="color: black;">h4</h4></div>
+				<div id="hdiv"><h5 style="color: black;">h5</h5></div>
+				<div id="hdiv"><h6 style="color: black;">h6</h6></div>
+			</div>
+		</div>
+		<div id="maindiv">
+			<h2>STEP 2. DIV </h2>
+			<h4>HTML에서 <a id="tags">div</a> 는 영역을 나누는데 쓰인다.</h4>
+			<div id="exdiv">
+				<div id="ex">Example</div>
+				<div style="background-color: red; height: 80px; text-align: center; font-size: 50px; color: white; margin: 1%;">div1</div>
+				<div style="background-color: orange; height: 80px; text-align: center; font-size: 50px; color: white; margin: 1%;">div2</div>
+				<div style="background-color: green; height: 80px; text-align: center; font-size: 50px; color: white; margin: 1%;">div3</div>
+				<div style="background-color: blue; height: 80px; text-align: center; font-size: 50px; color: white; margin: 1%;">div4</div>
+			</div>
+		</div>
+		<div id="maindiv">
+			<h2>STEP 3. INPUT </h2>
+			<h4>HTML에서 <a id="tags">input</a> 은 사용자가 text를 입력할 수 있게 해준다.</h4>
+			<div id="exdiv">
+				<div id="ex">Example</div>
+				<div style="text-align: center;"><input type="text" placeholder="ID를 입력하세요."></div>
+				<div style="text-align: center;"><input type="password" placeholder="비밀번호를 입력하세요."></div>
+				<div style="text-align: center;"><input type="number" placeholder="숫자를 입력하세요."></div>
+				<div style="text-align: center;"><input type="email" placeholder="e-mail을 입력하세요."></div>
+			</div>
+		</div>
+		<div id="maindiv">
+			<h2>STEP 4. BUTTON </h2>
+			<h4>HTML에서 <a id="tags">button</a> 은 클릭할 수 있는 버튼을 만들어준다.</h4>
+			<div id="exdiv">
+				<div id="ex">Example</div>
+				<div style="text-align: center;"><button id="exbutton">Click Me!</button></div>
+			</div>
+		</div>
+		<div id="maindiv">
+			<h2>STEP 5. TABLE </h2>
+			<h4>HTML에서 <a id="tags">table</a> 은 표를 만들 때 사용한다.</h4>
+			<div id="exdiv">
+				<div id="ex">Example</div>
+				<div style="text-align: center;">
+					<table class="table table-striped">
+						<thead>
+							<tr>
+								<th scope="col">#</th>
+								<th scope="col">COL 1</th>
+								<th scope="col">COL 2</th>
+								<th scope="col">COL 3</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row">ROW 1</th>
+								<td>blank</td>
+								<td>blank</td>
+								<td>blank</td>
+							</tr>
+							<tr>
+								<th scope="row">ROW 2</th>
+								<td>blank</td>
+								<td>blank</td>
+								<td>blank</td>
+							</tr>
+							<tr>
+								<th scope="row">ROW 3</th>
+								<td>blank</td>
+								<td>blank</td>
+								<td>blank</td>
+							</tr>
+							<tr>
+								<th scope="row">ROW 4</th>
+								<td>blank</td>
+								<td>blank</td>
+								<td>blank</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
